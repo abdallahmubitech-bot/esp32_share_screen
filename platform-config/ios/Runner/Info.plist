@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+    <key>NSLocalNetworkUsageDescription</key><string>SmartCast discovers and connects to your local SmartCast Hub and guest devices.</string>
+    <key>NSBonjourServices</key><array><string>_http._tcp</string><string>_smartcast._tcp</string></array>
+    <key>NSCameraUsageDescription</key><string>Camera access is used only when you choose to share your camera.</string>
+    <key>NSMicrophoneUsageDescription</key><string>Microphone access is used only when you choose to share audio.</string>
+    <key>NSBluetoothAlwaysUsageDescription</key><string>Bluetooth is used to detect configured room beacons nearby.</string>
+    <key>NSBluetoothPeripheralUsageDescription</key><string>Bluetooth is used to detect configured room beacons nearby.</string>
+    <key>NSAppTransportSecurity</key><dict><key>NSAllowsArbitraryLoads</key><true/></dict>
+</dict></plist>
